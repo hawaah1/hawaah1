@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/profile-banner.png" width="100%" />
+</p>
+
 # Hawa A.
 ### Health Informatics | Healthcare Analytics | Data Science
 
