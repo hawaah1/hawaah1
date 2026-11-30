@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="images/profile-banner.png" width="100%" alt="Hawa's Health Informatics Portfolio Banner">
+  <img src="./profile-banner.png" width="100%" alt="Profile Banner">
 </p>
+
 
 # Hawa A.
 ### Health Informatics | Healthcare Analytics | Data Science
