@@ -16,6 +16,7 @@ My interests include using data-driven approaches to understand healthcare trend
 - Clinical Data Management
 
 ### Technical Skills
+
 <p align="left">
   <img src="https://img.shields.io/badge/Python-6B6258?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-8C8175?style=flat-square&logo=postgresql&logoColor=white" />
@@ -24,6 +25,7 @@ My interests include using data-driven approaches to understand healthcare trend
   <img src="https://img.shields.io/badge/Tableau-6B6258?style=flat-square&logo=tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/Excel-8C8175?style=flat-square&logo=microsoftexcel&logoColor=white" />
 </p>
+
 | Category | Technologies |
 |---|---|
 | Programming & Analysis | Python, SQL, R |
