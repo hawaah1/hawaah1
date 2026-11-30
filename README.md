@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/profile-banner.png" width="100%" />
+  <img src="images/profile-banner.png" width="100%" alt="Hawa's Health Informatics Portfolio Banner">
 </p>
 
 # Hawa A.
