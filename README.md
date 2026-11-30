@@ -5,15 +5,6 @@
 
 Healthcare professional with a **Master of Science in Health Informatics** and experience in inpatient and retail pharmacy operations. I combine clinical workflow knowledge with technical skills in data analytics, database management, and healthcare information systems.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-6B6258?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-8C8175?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-6B6258?style=flat-square&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-8C8175?style=flat-square&logo=powerbi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tableau-6B6258?style=flat-square&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-8C8175?style=flat-square&logo=microsoftexcel&logoColor=white" />
-</p>
-
 My interests include using data-driven approaches to understand healthcare trends, improve operational workflows, and support informed decision-making.
 
 ### Areas of Interest
@@ -25,7 +16,14 @@ My interests include using data-driven approaches to understand healthcare trend
 - Clinical Data Management
 
 ### Technical Skills
-
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-6B6258?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-8C8175?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-6B6258?style=flat-square&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-8C8175?style=flat-square&logo=powerbi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tableau-6B6258?style=flat-square&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-8C8175?style=flat-square&logo=microsoftexcel&logoColor=white" />
+</p>
 | Category | Technologies |
 |---|---|
 | Programming & Analysis | Python, SQL, R |
