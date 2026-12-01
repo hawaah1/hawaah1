@@ -4,8 +4,6 @@
 
 ### Health Informatics | Healthcare Analytics | Data Analytics
 
-*Transforming healthcare data into meaningful insights.*
-
 ---
 
 ## About Me
