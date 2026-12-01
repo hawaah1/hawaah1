@@ -1,69 +1,103 @@
-<p align="center">
-  <img src="./5NY8cEMBCKyw5R5feMx--RKrONnQTeZPJ_1le02Mznqx9rwNQdqNbz0bTmEGMF9e5PUMoVyG8IlVBTDgrSZsWB2dK1SUZE7IMSa4veCtnaKZvwHLkQcUGhMHsr7i-yhJEBFnwq0iUx8GmkIRWdg7v0oJcBy9qe54K1QCIywU4M1sd5LSME5sK7Pao2MR4yZD.jpeg" width="100%" alt="Profile Banner">
-</p>
-
-
 # Hawa A.
-### Health Informatics | Healthcare Analytics | Data Science
+
+### Health Informatics | Healthcare Analytics | Data Analytics
+
+*Transforming healthcare data into meaningful insights.*
 
 ---
 
-Healthcare professional with a **Master of Science in Health Informatics** and experience in inpatient and retail pharmacy operations. I combine clinical workflow knowledge with technical skills in data analytics, database management, and healthcare information systems.
+## About Me
 
-My interests include using data-driven approaches to understand healthcare trends, improve operational workflows, and support informed decision-making.
+I am a Health Informatics graduate with a background
+in inpatient and retail pharmacy operations.
 
-### Areas of Interest
+I combine healthcare workflow knowledge with technical
+skills in data analytics, database management, and
+predictive modeling to explore healthcare challenges
+and support data-driven decision-making.
 
-- Healthcare Data Analytics
-- Health Information Systems & Interoperability
-- Predictive Modeling & Machine Learning
-- Healthcare Quality Improvement
-- Clinical Data Management
+My professional interests include healthcare analytics,
+clinical informatics, healthcare information systems,
+and quality improvement.
 
-### Technical Skills
+---
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-6B6258?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-8C8175?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-6B6258?style=flat-square&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-8C8175?style=flat-square&logo=powerbi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tableau-6B6258?style=flat-square&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-8C8175?style=flat-square&logo=microsoftexcel&logoColor=white" />
-</p>
+## Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Programming & Analysis | Python, SQL, R |
-| Data Visualization | Power BI, Tableau, Excel |
-| Data Science | Pandas, NumPy, Scikit-learn, Logistic Regression |
-| Databases | SQL Server, SQLite, BigQuery |
-| Healthcare Informatics | HL7, FHIR, SNOMED CT, ICD-10, LOINC, RxNorm |
-| Tools | Jupyter Notebook, Protégé, Minitab, Visio |
+### Programming & Data Analytics
 
-### Featured Projects
+![Python](https://img.shields.io/badge/Python-806B5A?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-B49A80?style=flat-square)
+![R](https://img.shields.io/badge/R-4A382E?style=flat-square&logo=r&logoColor=white)
 
-**Healthcare Data Analytics & Predictive Modeling**
+### Data Visualization & Reporting
 
-- [Heart Disease Analysis](https://github.com/hawaah1/Python-Projects/tree/main/Heart%20Disease%20Analysis) — Exploratory data analysis and predictive modeling using Python.
-- [Obesity Dataset Analysis](https://github.com/hawaah1/Python-Projects/tree/main/Predictive%20Analysis%20of%20Obesity%20Dataset) — Analysis of obesity-related data using predictive analytics.
-- [Dermatology Clinic Database](https://github.com/hawaah1/SQL-Projects) — Relational database design for managing clinical operations and patient information.
-- [Text Mining](https://github.com/hawaah1/Python-Projects/tree/main/Text%20Mining) — Python-based text analysis project.
+![Power BI](https://img.shields.io/badge/Power_BI-806B5A?style=flat-square)
+![Tableau](https://img.shields.io/badge/Tableau-B49A80?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-4A382E?style=flat-square)
 
-### Education
+### Healthcare Informatics
 
-**Master of Science, Health Informatics**  
+![Epic](https://img.shields.io/badge/Epic-806B5A?style=flat-square)
+![HL7](https://img.shields.io/badge/HL7-B49A80?style=flat-square)
+![FHIR](https://img.shields.io/badge/FHIR-4A382E?style=flat-square)
+![SNOMED CT](https://img.shields.io/badge/SNOMED_CT-806B5A?style=flat-square)
+![ICD 10](https://img.shields.io/badge/ICD_10-B49A80?style=flat-square)
+![LOINC](https://img.shields.io/badge/LOINC-4A382E?style=flat-square)
+![RxNorm](https://img.shields.io/badge/RxNorm-806B5A?style=flat-square)
 
-**Bachelor of Science, Healthcare Management/Administration**  
+### Tools & Methodologies
 
-### Certifications
+![Jupyter](https://img.shields.io/badge/Jupyter-806B5A?style=flat-square&logo=jupyter&logoColor=white)
+![Protege](https://img.shields.io/badge/Protege-B49A80?style=flat-square)
+![Minitab](https://img.shields.io/badge/Minitab-4A382E?style=flat-square)
+![Lean Six Sigma](https://img.shields.io/badge/Lean_Six_Sigma-806B5A?style=flat-square)
+
+---
+
+## Featured Projects
+
+### [01 | Python Projects](https://github.com/hawaah1/Python-Projects)
+
+- Heart Disease Analysis
+- Predictive Analysis of Obesity
+- Text Mining
+
+**Focus:** Healthcare analytics, exploratory data
+analysis, visualization, and predictive modeling.
+
+### [02 | SQL Projects](https://github.com/hawaah1/SQL-Projects)
+
+- Dermatology Clinic Database System
+
+**Focus:** Relational database design, entity
+relationship modeling, SQL queries, and healthcare
+data management.
+
+---
+
+## Education
+
+**Master of Science in Health Informatics**  
+SUNY Institute of Technology | 2025
+
+**Bachelor of Science in Healthcare Management**  
+St. Francis College | 2024
+
+---
+
+## Certifications
 
 - Google Data Analytics Professional Certificate
 - Microsoft Power BI Data Analyst Certificate
-
-### Connect
-
-[LinkedIn](https://www.linkedin.com/in/hawa-ahmed/) · [GitHub](https://github.com/hawaah1)
+- Lean Six Sigma Green Belt
+- Certified Pharmacy Technician (CPhT)
 
 ---
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-806B5A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hawa-ahmed/)
+
 
 *Interested in the intersection of healthcare, technology, and data.*
