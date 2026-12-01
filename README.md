@@ -52,10 +52,8 @@ My interests include using data-driven approaches to understand healthcare trend
 ### Education
 
 **Master of Science, Health Informatics**  
-SUNY Institute of Technology | 2025
 
 **Bachelor of Science, Healthcare Management/Administration**  
-St. Francis College | 2024
 
 ### Certifications
 
