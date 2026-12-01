@@ -81,10 +81,10 @@ data management.
 ## Education
 
 **Master of Science in Health Informatics**  
-SUNY Institute of Technology | 2025
+2025
 
 **Bachelor of Science in Healthcare Management**  
-St. Francis College | 2024
+2024
 
 ---
 
