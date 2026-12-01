@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 180">
+  <rect width="700" height="180" rx="5" fill="#E9DFD2"/>
+  <circle cx="695" cy="3" r="120" fill="#B49A80" opacity=".24"/>
+  <circle cx="8" cy="190" r="90" fill="#806B5A" opacity=".13"/>
+  <path d="M270 116 H430" stroke="#B49A80" stroke-width="1.5"/>
+  <text x="350" y="65" text-anchor="middle" font-size="34" font-family="Georgia,serif" fill="#4A382E">Hawa A.</text>
+  <text x="350" y="95" text-anchor="middle" font-size="12" letter-spacing="2" fill="#806B5A">HEALTH INFORMATICS &amp; DATA ANALYTICS</text>
+  <text x="350" y="142" text-anchor="middle" font-size="12" font-family="Georgia,serif" fill="#4A382E">Transforming healthcare data into meaningful insights</text>
+</svg>
