@@ -1,4 +1,6 @@
-# Hawa A.
+<p align="center">
+  <img src="./profile-banner.svg" width="100%" alt="Health Informatics Portfolio Banner">
+</p>
 
 ### Health Informatics | Healthcare Analytics | Data Analytics
 
