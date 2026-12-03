@@ -55,30 +55,93 @@ and quality improvement.
 
 ---
 
+
 ## Featured Projects
 
-### [01 | Python Projects](https://github.com/hawaah1/Python-Projects)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/01-Python-967455?style=flat-square&logo=python&logoColor=white" />
+
+<h3>Python Projects</h3>
 
 - Heart Disease Analysis
 - Predictive Analysis of Obesity
 - Text Mining
 
-**Focus:** Healthcare analytics, exploratory data
-analysis, visualization, and predictive modeling.
+<b>Focus:</b> Healthcare analytics, predictive modeling, exploratory data analysis, and text mining.
 
-### [02 | SQL Projects](https://github.com/hawaah1/SQL-Projects)
+<a href="https://github.com/hawaah1/Python-Projects">View Projects →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/02-SQL-967455?style=flat-square&logo=postgresql&logoColor=white" />
+
+<h3>SQL Projects</h3>
 
 - Dermatology Clinic Database System
 
-**Focus:** Relational database design, entity
-relationship modeling, SQL queries, and healthcare
-data management.
+<b>Focus:</b> Relational database design, entity relationship modeling, SQL queries, and healthcare data management.
 
-### [03 | Ontology Projects](https://github.com/hawaah1/Wearable-Health-Devices-Ontology)
+<a href="https://github.com/hawaah1/SQL-Projects">View Projects →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/03-Ontology-967455?style=flat-square&logo=semanticweb&logoColor=white" />
+
+<h3>Ontology Projects</h3>
 
 - Wearable Health Devices Ontology
 
-**Focus:** Ontology engineering, semantic modeling, knowledge representation, description logic queries, and healthcare data interoperability.
+<b>Focus:</b> Ontology engineering, semantic modeling, knowledge representation, and healthcare interoperability.
+
+<a href="https://github.com/hawaah1/Wearable-Health-Devices-Ontology">View Projects →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/04-Quality_Improvement-967455?style=flat-square" />
+
+<h3>Quality Improvement</h3>
+
+<b>Focus:</b> Lean Six Sigma, DMAIC, workflow optimization, root cause analysis, and process improvement.
+
+<i>Coming soon</i>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/05-Power_BI-967455?style=flat-square&logo=powerbi&logoColor=white" />
+
+<h3>Power BI Projects</h3>
+
+<b>Focus:</b> Interactive dashboards, KPI monitoring, business intelligence, and healthcare reporting.
+
+<i>Coming soon</i>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/06-Tableau-967455?style=flat-square&logo=tableau&logoColor=white" />
+
+<h3>Tableau Projects</h3>
+
+<b>Focus:</b> Healthcare analytics, interactive visualizations, and data storytelling.
+
+<i>Coming soon</i>
+
+</td>
+</tr>
+</table>
 
 ---
 
