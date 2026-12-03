@@ -89,7 +89,9 @@ and quality improvement.
 
 </td>
 </tr>
+</table>
 
+<table>
 <tr>
 <td width="50%" valign="top">
 
@@ -116,7 +118,9 @@ and quality improvement.
 
 </td>
 </tr>
+</table>
 
+<table>
 <tr>
 <td width="50%" valign="top">
 
