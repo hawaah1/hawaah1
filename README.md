@@ -74,6 +74,12 @@ analysis, visualization, and predictive modeling.
 relationship modeling, SQL queries, and healthcare
 data management.
 
+### [03 | Ontology Projects](https://github.com/hawaah1/Wearable-Health-Devices-Ontology)
+
+- Wearable Health Devices Ontology
+
+**Focus:** Ontology engineering, semantic modeling, knowledge representation, description logic queries, and healthcare data interoperability.
+
 ---
 
 ## Education
